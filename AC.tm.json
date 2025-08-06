@@ -1,0 +1,33 @@
+{
+    "title": "AC",
+    "description": "AC (Air Conditioning) system control",
+    "properties": {
+        "temperature": {
+            "type": "number",
+            "description": "Desired temperature setting for the AC system in degrees Celsius",
+            "default": 24,
+            "readOnly": false
+        }
+    },
+    "actions": {
+        "increment": {
+            "input": {
+                "type": "number",
+                "minimum": 1,
+                "maximum": 5
+            }
+        },
+        "decrement": {
+            "input": {
+                "type": "number",
+                "minimum": 1,
+                "maximum": 5
+            }
+        }     
+    },
+    "events": {
+        "overheating": {
+            "description": "Triggered when the AC system detects overheating"
+        }
+    }
+}
